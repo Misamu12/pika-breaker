@@ -1,0 +1,352 @@
+[Wed Aug 19 13:46:27 2026] PHP 8.3.6 Development Server (http://localhost:2525) started
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34542 Accepted
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34542 [302]: GET /
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34542 Closing
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34548 Accepted
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34548 [200]: GET /login.php
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34548 Closing
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34556 Accepted
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34558 Accepted
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34556 [200]: GET /assets/css/bootstrap.min.css
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34558 [200]: GET /assets/css/style.css
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34556 Closing
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34558 Closing
+[Wed Aug 19 13:59:04 2026] 127.0.0.1:34568 Accepted
+[Wed Aug 19 13:59:05 2026] 127.0.0.1:34568 [404]: GET /favicon.ico - No such file or directory
+[Wed Aug 19 13:59:05 2026] 127.0.0.1:34568 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33562 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33562 [200]: POST /login.php
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33562 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33566 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33566 [200]: GET /assets/css/bootstrap.min.css
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33580 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33566 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33580 [200]: GET /assets/css/style.css
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33580 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33592 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33592 [200]: GET /panel.php
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33592 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33606 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33606 [200]: GET /assets/css/bootstrap.min.css
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33606 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33608 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33608 [200]: GET /assets/css/light-theme.min.css
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33616 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33608 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33616 [200]: GET /assets/js/jquery.min.js
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33616 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33618 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33618 [200]: GET /assets/js/script.js
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33622 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33618 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33622 [200]: GET /assets/js/sweetalert2.min.js
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33632 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33622 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33632 [200]: GET /assets/js/growl-notification.min.js
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33632 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33634 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33634 [200]: GET /Settings.json
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33634 Closing
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33648 Accepted
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33648 [200]: POST /list_templates.php
+[Wed Aug 19 13:59:11 2026] 127.0.0.1:33648 Closing
+[Wed Aug 19 13:59:14 2026] 127.0.0.1:33664 Accepted
+[Wed Aug 19 13:59:14 2026] 127.0.0.1:33664 [200]: POST /receiver.php
+[Wed Aug 19 13:59:14 2026] 127.0.0.1:33664 Closing
+[Wed Aug 19 13:59:16 2026] 127.0.0.1:43752 Accepted
+[Wed Aug 19 13:59:16 2026] 127.0.0.1:43752 [200]: POST /receiver.php
+[Wed Aug 19 13:59:16 2026] 127.0.0.1:43752 Closing
+[Wed Aug 19 13:59:19 2026] 127.0.0.1:43758 Accepted
+[Wed Aug 19 13:59:19 2026] 127.0.0.1:43758 [200]: POST /receiver.php
+[Wed Aug 19 13:59:19 2026] 127.0.0.1:43758 Closing
+[Wed Aug 19 13:59:21 2026] 127.0.0.1:43762 Accepted
+[Wed Aug 19 13:59:21 2026] 127.0.0.1:43762 [200]: POST /receiver.php
+[Wed Aug 19 13:59:21 2026] 127.0.0.1:43762 Closing
+[Wed Aug 19 13:59:23 2026] 127.0.0.1:43776 Accepted
+[Wed Aug 19 13:59:23 2026] 127.0.0.1:43776 [200]: POST /receiver.php
+[Wed Aug 19 13:59:23 2026] 127.0.0.1:43776 Closing
+[Wed Aug 19 13:59:25 2026] 127.0.0.1:43780 Accepted
+[Wed Aug 19 13:59:25 2026] 127.0.0.1:43780 [200]: GET /templates/camera_temp/index.html
+[Wed Aug 19 13:59:25 2026] 127.0.0.1:43780 Closing
+[Wed Aug 19 13:59:25 2026] 127.0.0.1:43786 Accepted
+[Wed Aug 19 13:59:25 2026] 127.0.0.1:43786 [200]: POST /receiver.php
+[Wed Aug 19 13:59:25 2026] 127.0.0.1:43786 Closing
+[Wed Aug 19 13:59:27 2026] 127.0.0.1:58210 Accepted
+[Wed Aug 19 13:59:27 2026] 127.0.0.1:58210 [200]: POST /receiver.php
+[Wed Aug 19 13:59:27 2026] 127.0.0.1:58210 Closing
+[Wed Aug 19 13:59:29 2026] 127.0.0.1:58218 Accepted
+[Wed Aug 19 13:59:29 2026] 127.0.0.1:58218 [200]: POST /receiver.php
+[Wed Aug 19 13:59:29 2026] 127.0.0.1:58218 Closing
+[Wed Aug 19 13:59:31 2026] 127.0.0.1:58220 Accepted
+[Wed Aug 19 13:59:31 2026] 127.0.0.1:58220 [200]: POST /receiver.php
+[Wed Aug 19 13:59:31 2026] 127.0.0.1:58220 Closing
+[Wed Aug 19 13:59:33 2026] 127.0.0.1:58232 Accepted
+[Wed Aug 19 13:59:33 2026] 127.0.0.1:58232 [200]: POST /receiver.php
+[Wed Aug 19 13:59:33 2026] 127.0.0.1:58232 Closing
+[Wed Aug 19 13:59:35 2026] 127.0.0.1:51004 Accepted
+[Wed Aug 19 13:59:35 2026] 127.0.0.1:51004 [200]: POST /receiver.php
+[Wed Aug 19 13:59:35 2026] 127.0.0.1:51004 Closing
+[Wed Aug 19 13:59:37 2026] 127.0.0.1:51020 Accepted
+[Wed Aug 19 13:59:37 2026] 127.0.0.1:51020 [200]: POST /receiver.php
+[Wed Aug 19 13:59:37 2026] 127.0.0.1:51020 Closing
+[Wed Aug 19 13:59:39 2026] 127.0.0.1:51022 Accepted
+[Wed Aug 19 13:59:39 2026] 127.0.0.1:51022 [200]: POST /receiver.php
+[Wed Aug 19 13:59:39 2026] 127.0.0.1:51022 Closing
+[Wed Aug 19 13:59:41 2026] 127.0.0.1:51024 Accepted
+[Wed Aug 19 13:59:41 2026] 127.0.0.1:51024 [200]: POST /receiver.php
+[Wed Aug 19 13:59:41 2026] 127.0.0.1:51024 Closing
+[Wed Aug 19 13:59:43 2026] 127.0.0.1:51038 Accepted
+[Wed Aug 19 13:59:43 2026] 127.0.0.1:51038 [200]: POST /receiver.php
+[Wed Aug 19 13:59:43 2026] 127.0.0.1:51038 Closing
+[Wed Aug 19 13:59:45 2026] 127.0.0.1:35490 Accepted
+[Wed Aug 19 13:59:45 2026] 127.0.0.1:35490 [200]: POST /receiver.php
+[Wed Aug 19 13:59:45 2026] 127.0.0.1:35490 Closing
+[Wed Aug 19 13:59:47 2026] 127.0.0.1:35498 Accepted
+[Wed Aug 19 13:59:47 2026] 127.0.0.1:35498 [200]: POST /receiver.php
+[Wed Aug 19 13:59:47 2026] 127.0.0.1:35498 Closing
+[Wed Aug 19 13:59:49 2026] 127.0.0.1:35510 Accepted
+[Wed Aug 19 13:59:49 2026] 127.0.0.1:35510 [200]: POST /receiver.php
+[Wed Aug 19 13:59:49 2026] 127.0.0.1:35510 Closing
+[Wed Aug 19 13:59:51 2026] 127.0.0.1:35524 Accepted
+[Wed Aug 19 13:59:51 2026] 127.0.0.1:35524 [200]: POST /receiver.php
+[Wed Aug 19 13:59:51 2026] 127.0.0.1:35524 Closing
+[Wed Aug 19 13:59:53 2026] 127.0.0.1:35530 Accepted
+[Wed Aug 19 13:59:53 2026] 127.0.0.1:35530 [200]: POST /receiver.php
+[Wed Aug 19 13:59:53 2026] 127.0.0.1:35530 Closing
+[Wed Aug 19 13:59:56 2026] 127.0.0.1:35082 Accepted
+[Wed Aug 19 13:59:56 2026] 127.0.0.1:35082 [200]: POST /receiver.php
+[Wed Aug 19 13:59:56 2026] 127.0.0.1:35082 Closing
+[Wed Aug 19 13:59:58 2026] 127.0.0.1:35092 Accepted
+[Wed Aug 19 13:59:58 2026] 127.0.0.1:35092 [200]: POST /receiver.php
+[Wed Aug 19 13:59:58 2026] 127.0.0.1:35092 Closing
+[Wed Aug 19 14:00:00 2026] 127.0.0.1:35100 Accepted
+[Wed Aug 19 14:00:00 2026] 127.0.0.1:35100 [200]: POST /receiver.php
+[Wed Aug 19 14:00:00 2026] 127.0.0.1:35100 Closing
+[Wed Aug 19 14:00:02 2026] 127.0.0.1:35114 Accepted
+[Wed Aug 19 14:00:02 2026] 127.0.0.1:35114 [200]: POST /receiver.php
+[Wed Aug 19 14:00:02 2026] 127.0.0.1:35114 Closing
+[Wed Aug 19 14:00:04 2026] 127.0.0.1:35124 Accepted
+[Wed Aug 19 14:00:04 2026] 127.0.0.1:35124 [200]: POST /receiver.php
+[Wed Aug 19 14:00:04 2026] 127.0.0.1:35124 Closing
+[Wed Aug 19 14:00:06 2026] 127.0.0.1:60422 Accepted
+[Wed Aug 19 14:00:06 2026] 127.0.0.1:60422 [200]: POST /receiver.php
+[Wed Aug 19 14:00:06 2026] 127.0.0.1:60422 Closing
+[Wed Aug 19 14:00:08 2026] 127.0.0.1:60428 Accepted
+[Wed Aug 19 14:00:08 2026] 127.0.0.1:60428 [200]: POST /receiver.php
+[Wed Aug 19 14:00:08 2026] 127.0.0.1:60428 Closing
+[Wed Aug 19 14:00:10 2026] 127.0.0.1:60444 Accepted
+[Wed Aug 19 14:00:10 2026] 127.0.0.1:60444 [200]: POST /receiver.php
+[Wed Aug 19 14:00:10 2026] 127.0.0.1:60444 Closing
+[Wed Aug 19 14:00:12 2026] 127.0.0.1:60456 Accepted
+[Wed Aug 19 14:00:12 2026] 127.0.0.1:60456 [200]: POST /receiver.php
+[Wed Aug 19 14:00:12 2026] 127.0.0.1:60456 Closing
+[Wed Aug 19 14:00:14 2026] 127.0.0.1:60458 Accepted
+[Wed Aug 19 14:00:14 2026] 127.0.0.1:60458 [200]: POST /receiver.php
+[Wed Aug 19 14:00:14 2026] 127.0.0.1:60458 Closing
+[Wed Aug 19 14:00:16 2026] 127.0.0.1:45014 Accepted
+[Wed Aug 19 14:00:16 2026] 127.0.0.1:45014 [200]: POST /receiver.php
+[Wed Aug 19 14:00:16 2026] 127.0.0.1:45014 Closing
+[Wed Aug 19 14:00:18 2026] 127.0.0.1:45020 Accepted
+[Wed Aug 19 14:00:18 2026] 127.0.0.1:45020 [200]: POST /receiver.php
+[Wed Aug 19 14:00:18 2026] 127.0.0.1:45020 Closing
+[Wed Aug 19 14:00:20 2026] 127.0.0.1:45026 Accepted
+[Wed Aug 19 14:00:20 2026] 127.0.0.1:45026 [200]: POST /receiver.php
+[Wed Aug 19 14:00:20 2026] 127.0.0.1:45026 Closing
+[Wed Aug 19 14:00:22 2026] 127.0.0.1:45042 Accepted
+[Wed Aug 19 14:00:22 2026] 127.0.0.1:45042 [200]: POST /receiver.php
+[Wed Aug 19 14:00:22 2026] 127.0.0.1:45042 Closing
+[Wed Aug 19 14:00:24 2026] 127.0.0.1:45050 Accepted
+[Wed Aug 19 14:00:24 2026] 127.0.0.1:45050 [200]: POST /receiver.php
+[Wed Aug 19 14:00:24 2026] 127.0.0.1:45050 Closing
+[Wed Aug 19 14:00:26 2026] 127.0.0.1:56132 Accepted
+[Wed Aug 19 14:00:26 2026] 127.0.0.1:56132 [200]: POST /receiver.php
+[Wed Aug 19 14:00:26 2026] 127.0.0.1:56132 Closing
+[Wed Aug 19 14:00:28 2026] 127.0.0.1:56136 Accepted
+[Wed Aug 19 14:00:28 2026] 127.0.0.1:56136 [200]: POST /receiver.php
+[Wed Aug 19 14:00:28 2026] 127.0.0.1:56136 Closing
+[Wed Aug 19 14:00:30 2026] 127.0.0.1:56140 Accepted
+[Wed Aug 19 14:00:30 2026] 127.0.0.1:56140 [200]: POST /receiver.php
+[Wed Aug 19 14:00:30 2026] 127.0.0.1:56140 Closing
+[Wed Aug 19 14:00:32 2026] 127.0.0.1:56148 Accepted
+[Wed Aug 19 14:00:32 2026] 127.0.0.1:56148 [200]: POST /receiver.php
+[Wed Aug 19 14:00:32 2026] 127.0.0.1:56148 Closing
+[Wed Aug 19 14:00:34 2026] 127.0.0.1:56158 Accepted
+[Wed Aug 19 14:00:34 2026] 127.0.0.1:56158 [200]: POST /receiver.php
+[Wed Aug 19 14:00:34 2026] 127.0.0.1:56158 Closing
+[Wed Aug 19 14:00:36 2026] 127.0.0.1:33372 Accepted
+[Wed Aug 19 14:00:36 2026] 127.0.0.1:33372 [200]: POST /receiver.php
+[Wed Aug 19 14:00:36 2026] 127.0.0.1:33372 Closing
+[Wed Aug 19 14:00:38 2026] 127.0.0.1:33384 Accepted
+[Wed Aug 19 14:00:38 2026] 127.0.0.1:33384 [200]: POST /receiver.php
+[Wed Aug 19 14:00:38 2026] 127.0.0.1:33384 Closing
+[Wed Aug 19 14:00:40 2026] 127.0.0.1:33394 Accepted
+[Wed Aug 19 14:00:40 2026] 127.0.0.1:33394 [200]: POST /receiver.php
+[Wed Aug 19 14:00:40 2026] 127.0.0.1:33394 Closing
+[Wed Aug 19 14:00:42 2026] 127.0.0.1:33398 Accepted
+[Wed Aug 19 14:00:42 2026] 127.0.0.1:33398 [200]: POST /receiver.php
+[Wed Aug 19 14:00:42 2026] 127.0.0.1:33398 Closing
+[Wed Aug 19 14:00:44 2026] 127.0.0.1:33410 Accepted
+[Wed Aug 19 14:00:44 2026] 127.0.0.1:33410 [200]: POST /receiver.php
+[Wed Aug 19 14:00:44 2026] 127.0.0.1:33410 Closing
+[Wed Aug 19 14:00:46 2026] 127.0.0.1:44142 Accepted
+[Wed Aug 19 14:00:46 2026] 127.0.0.1:44142 [200]: POST /receiver.php
+[Wed Aug 19 14:00:46 2026] 127.0.0.1:44142 Closing
+[Wed Aug 19 14:00:48 2026] 127.0.0.1:44156 Accepted
+[Wed Aug 19 14:00:48 2026] 127.0.0.1:44156 [200]: POST /receiver.php
+[Wed Aug 19 14:00:48 2026] 127.0.0.1:44156 Closing
+[Wed Aug 19 14:00:50 2026] 127.0.0.1:44166 Accepted
+[Wed Aug 19 14:00:50 2026] 127.0.0.1:44166 [200]: POST /receiver.php
+[Wed Aug 19 14:00:50 2026] 127.0.0.1:44166 Closing
+[Wed Aug 19 14:00:52 2026] 127.0.0.1:44176 Accepted
+[Wed Aug 19 14:00:52 2026] 127.0.0.1:44176 [200]: POST /receiver.php
+[Wed Aug 19 14:00:52 2026] 127.0.0.1:44176 Closing
+[Wed Aug 19 14:00:54 2026] 127.0.0.1:44180 Accepted
+[Wed Aug 19 14:00:54 2026] 127.0.0.1:44180 [200]: POST /receiver.php
+[Wed Aug 19 14:00:54 2026] 127.0.0.1:44180 Closing
+[Wed Aug 19 14:00:56 2026] 127.0.0.1:38786 Accepted
+[Wed Aug 19 14:00:56 2026] 127.0.0.1:38786 [200]: POST /receiver.php
+[Wed Aug 19 14:00:56 2026] 127.0.0.1:38786 Closing
+[Wed Aug 19 14:00:58 2026] 127.0.0.1:38802 Accepted
+[Wed Aug 19 14:00:58 2026] 127.0.0.1:38802 [200]: POST /receiver.php
+[Wed Aug 19 14:00:58 2026] 127.0.0.1:38802 Closing
+[Wed Aug 19 14:01:00 2026] 127.0.0.1:38810 Accepted
+[Wed Aug 19 14:01:00 2026] 127.0.0.1:38810 [200]: POST /receiver.php
+[Wed Aug 19 14:01:00 2026] 127.0.0.1:38810 Closing
+[Wed Aug 19 14:01:03 2026] 127.0.0.1:38816 Accepted
+[Wed Aug 19 14:01:03 2026] 127.0.0.1:38816 [200]: POST /receiver.php
+[Wed Aug 19 14:01:03 2026] 127.0.0.1:38816 Closing
+[Wed Aug 19 14:01:05 2026] 127.0.0.1:38832 Accepted
+[Wed Aug 19 14:01:05 2026] 127.0.0.1:38832 [200]: POST /receiver.php
+[Wed Aug 19 14:01:05 2026] 127.0.0.1:38832 Closing
+[Wed Aug 19 14:01:07 2026] 127.0.0.1:50422 Accepted
+[Wed Aug 19 14:01:07 2026] 127.0.0.1:50422 [200]: POST /receiver.php
+[Wed Aug 19 14:01:07 2026] 127.0.0.1:50422 Closing
+[Wed Aug 19 14:01:09 2026] 127.0.0.1:50424 Accepted
+[Wed Aug 19 14:01:09 2026] 127.0.0.1:50424 [200]: POST /receiver.php
+[Wed Aug 19 14:01:09 2026] 127.0.0.1:50424 Closing
+[Wed Aug 19 14:01:11 2026] 127.0.0.1:50438 Accepted
+[Wed Aug 19 14:01:11 2026] 127.0.0.1:50438 [200]: POST /receiver.php
+[Wed Aug 19 14:01:11 2026] 127.0.0.1:50438 Closing
+[Wed Aug 19 14:01:13 2026] 127.0.0.1:50444 Accepted
+[Wed Aug 19 14:01:13 2026] 127.0.0.1:50444 [200]: POST /receiver.php
+[Wed Aug 19 14:01:13 2026] 127.0.0.1:50444 Closing
+[Wed Aug 19 14:01:15 2026] 127.0.0.1:50460 Accepted
+[Wed Aug 19 14:01:15 2026] 127.0.0.1:50460 [200]: POST /receiver.php
+[Wed Aug 19 14:01:15 2026] 127.0.0.1:50460 Closing
+[Wed Aug 19 14:01:17 2026] 127.0.0.1:58546 Accepted
+[Wed Aug 19 14:01:17 2026] 127.0.0.1:58546 [200]: POST /receiver.php
+[Wed Aug 19 14:01:17 2026] 127.0.0.1:58546 Closing
+[Wed Aug 19 14:01:19 2026] 127.0.0.1:58548 Accepted
+[Wed Aug 19 14:01:19 2026] 127.0.0.1:58548 [200]: POST /receiver.php
+[Wed Aug 19 14:01:19 2026] 127.0.0.1:58548 Closing
+[Wed Aug 19 14:01:21 2026] 127.0.0.1:58556 Accepted
+[Wed Aug 19 14:01:21 2026] 127.0.0.1:58556 [200]: POST /receiver.php
+[Wed Aug 19 14:01:21 2026] 127.0.0.1:58556 Closing
+[Wed Aug 19 14:01:23 2026] 127.0.0.1:58562 Accepted
+[Wed Aug 19 14:01:23 2026] 127.0.0.1:58562 [200]: POST /receiver.php
+[Wed Aug 19 14:01:23 2026] 127.0.0.1:58562 Closing
+[Wed Aug 19 14:01:25 2026] 127.0.0.1:58566 Accepted
+[Wed Aug 19 14:01:25 2026] 127.0.0.1:58566 [200]: POST /receiver.php
+[Wed Aug 19 14:01:25 2026] 127.0.0.1:58566 Closing
+[Wed Aug 19 14:01:27 2026] 127.0.0.1:60922 Accepted
+[Wed Aug 19 14:01:27 2026] 127.0.0.1:60922 [200]: POST /receiver.php
+[Wed Aug 19 14:01:27 2026] 127.0.0.1:60922 Closing
+[Wed Aug 19 14:01:29 2026] 127.0.0.1:60938 Accepted
+[Wed Aug 19 14:01:29 2026] 127.0.0.1:60938 [200]: POST /receiver.php
+[Wed Aug 19 14:01:29 2026] 127.0.0.1:60938 Closing
+[Wed Aug 19 14:01:31 2026] 127.0.0.1:60948 Accepted
+[Wed Aug 19 14:01:31 2026] 127.0.0.1:60948 [200]: POST /receiver.php
+[Wed Aug 19 14:01:31 2026] 127.0.0.1:60948 Closing
+[Wed Aug 19 14:01:33 2026] 127.0.0.1:60950 Accepted
+[Wed Aug 19 14:01:33 2026] 127.0.0.1:60950 [200]: POST /receiver.php
+[Wed Aug 19 14:01:33 2026] 127.0.0.1:60950 Closing
+[Wed Aug 19 14:01:35 2026] 127.0.0.1:60954 Accepted
+[Wed Aug 19 14:01:35 2026] 127.0.0.1:60954 [200]: POST /receiver.php
+[Wed Aug 19 14:01:35 2026] 127.0.0.1:60954 Closing
+[Wed Aug 19 14:01:37 2026] 127.0.0.1:50162 Accepted
+[Wed Aug 19 14:01:37 2026] 127.0.0.1:50162 [200]: POST /receiver.php
+[Wed Aug 19 14:01:37 2026] 127.0.0.1:50162 Closing
+[Wed Aug 19 14:01:38 2026] 127.0.0.1:50176 Accepted
+[Wed Aug 19 14:01:38 2026] 127.0.0.1:50176 [200]: GET /templates/camera_temp/index.html
+[Wed Aug 19 14:01:38 2026] 127.0.0.1:50176 Closing
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50178 Accepted
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50178 [200]: POST /receiver.php
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50178 Closing
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50188 Accepted
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50188 [200]: GET /templates/camera_temp/style.css
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50204 Accepted
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50188 Closing
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50204 [200]: GET /assets/js/jquery.min.js
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50216 Accepted
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50204 Closing
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50216 [200]: GET /assets/js/loc.js
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50216 Closing
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50228 Accepted
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50228 [200]: GET /templates/camera_temp/all.css
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50228 Closing
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50232 Accepted
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50232 [200]: GET /assets/js/client.min.js
+[Wed Aug 19 14:01:39 2026] 127.0.0.1:50232 Closing
+[Wed Aug 19 14:01:41 2026] 127.0.0.1:50240 Accepted
+[Wed Aug 19 14:01:41 2026] 127.0.0.1:50240 [200]: POST /receiver.php
+[Wed Aug 19 14:01:41 2026] 127.0.0.1:50240 Closing
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50244 Accepted
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50244 [404]: GET /favicon.ico - No such file or directory
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50244 Closing
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50250 Accepted
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50250 [404]: GET /templates/webfonts/fa-solid-900.woff2 - No such file or directory
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50250 Closing
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50252 Accepted
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50252 [404]: GET /templates/webfonts/fa-solid-900.woff - No such file or directory
+[Wed Aug 19 14:01:42 2026] 127.0.0.1:50252 Closing
+[Wed Aug 19 14:01:43 2026] 127.0.0.1:50258 Accepted
+[Wed Aug 19 14:01:43 2026] 127.0.0.1:50258 [404]: GET /templates/webfonts/fa-solid-900.ttf - No such file or directory
+[Wed Aug 19 14:01:43 2026] 127.0.0.1:50258 Closing
+[Wed Aug 19 14:01:43 2026] 127.0.0.1:50260 Accepted
+[Wed Aug 19 14:01:43 2026] 127.0.0.1:50260 [200]: POST /receiver.php
+[Wed Aug 19 14:01:43 2026] 127.0.0.1:50260 Closing
+[Wed Aug 19 14:01:45 2026] 127.0.0.1:50270 Accepted
+[Wed Aug 19 14:01:45 2026] 127.0.0.1:50270 [200]: POST /receiver.php
+[Wed Aug 19 14:01:45 2026] 127.0.0.1:50270 Closing
+[Wed Aug 19 14:01:47 2026] 127.0.0.1:53340 Accepted
+[Wed Aug 19 14:01:47 2026] 127.0.0.1:53340 [200]: POST /templates/camera_temp/handler.php
+[Wed Aug 19 14:01:47 2026] 127.0.0.1:53340 Closing
+[Wed Aug 19 14:01:47 2026] 127.0.0.1:53342 Accepted
+[Wed Aug 19 14:01:47 2026] 127.0.0.1:53342 [200]: POST /receiver.php
+[Wed Aug 19 14:01:47 2026] 127.0.0.1:53342 Closing
+[Wed Aug 19 14:01:49 2026] 127.0.0.1:53358 Accepted
+[Wed Aug 19 14:01:49 2026] 127.0.0.1:53358 [200]: POST /receiver.php
+[Wed Aug 19 14:01:49 2026] 127.0.0.1:53358 Closing
+[Wed Aug 19 14:01:51 2026] 127.0.0.1:53364 Accepted
+[Wed Aug 19 14:01:51 2026] 127.0.0.1:53364 [200]: POST /receiver.php
+[Wed Aug 19 14:01:51 2026] 127.0.0.1:53364 Closing
+[Wed Aug 19 14:01:53 2026] 127.0.0.1:53380 Accepted
+[Wed Aug 19 14:01:53 2026] 127.0.0.1:53380 [200]: POST /receiver.php
+[Wed Aug 19 14:01:53 2026] 127.0.0.1:53380 Closing
+[Wed Aug 19 14:01:55 2026] 127.0.0.1:53392 Accepted
+[Wed Aug 19 14:01:55 2026] 127.0.0.1:53398 Accepted
+[Wed Aug 19 14:01:55 2026] 127.0.0.1:53398 [200]: POST /receiver.php
+[Wed Aug 19 14:01:55 2026] 127.0.0.1:53398 Closing
+[Wed Aug 19 14:01:55 2026] 127.0.0.1:53392 [200]: POST /templates/camera_temp/post.php
+[Wed Aug 19 14:01:55 2026] 127.0.0.1:53392 Closing
+[Wed Aug 19 14:01:57 2026] 127.0.0.1:60462 Accepted
+[Wed Aug 19 14:01:57 2026] 127.0.0.1:60462 [200]: POST /receiver.php
+[Wed Aug 19 14:01:57 2026] 127.0.0.1:60462 Closing
+[Wed Aug 19 14:01:59 2026] 127.0.0.1:60466 Accepted
+[Wed Aug 19 14:01:59 2026] 127.0.0.1:60466 [200]: POST /receiver.php
+[Wed Aug 19 14:01:59 2026] 127.0.0.1:60466 Closing
+[Wed Aug 19 14:02:00 2026] 127.0.0.1:60482 Accepted
+[Wed Aug 19 14:02:00 2026] 127.0.0.1:60482 [200]: GET /images/cam19Aug2026130155.png
+[Wed Aug 19 14:02:00 2026] 127.0.0.1:60482 Closing
+[Wed Aug 19 14:02:01 2026] 127.0.0.1:60486 Accepted
+[Wed Aug 19 14:02:01 2026] 127.0.0.1:60486 [200]: POST /receiver.php
+[Wed Aug 19 14:02:01 2026] 127.0.0.1:60486 Closing
+[Wed Aug 19 14:02:03 2026] 127.0.0.1:60492 Accepted
+[Wed Aug 19 14:02:03 2026] 127.0.0.1:60492 [200]: POST /receiver.php
+[Wed Aug 19 14:02:03 2026] 127.0.0.1:60492 Closing
+[Wed Aug 19 14:02:03 2026] 127.0.0.1:60500 Accepted
+[Wed Aug 19 14:02:04 2026] 127.0.0.1:60500 [200]: POST /templates/camera_temp/post.php
+[Wed Aug 19 14:02:04 2026] 127.0.0.1:60500 Closing
+[Wed Aug 19 14:02:05 2026] 127.0.0.1:60516 Accepted
+[Wed Aug 19 14:02:05 2026] 127.0.0.1:60516 [200]: POST /receiver.php
+[Wed Aug 19 14:02:05 2026] 127.0.0.1:60516 Closing
